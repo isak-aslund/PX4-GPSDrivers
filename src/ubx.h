@@ -191,6 +191,9 @@
 #define UBX_RX_NAV_STATUS_SPOOFDETSTATE_MASK    0b00011000 /**< spoofDetState (Spoofing detection state) */
 #define UBX_RX_NAV_STATUS_SPOOFDETSTATE_SHIFT   3
 
+/** Longest antenna baseline for which a reported GNSS heading is used [m] */
+#define UBX_HEADING_MAX_BASELINE_M              10.f
+
 /* RX NAV-PVT message content details */
 /*   Bitfield "valid" masks */
 #define UBX_RX_NAV_PVT_VALID_VALIDDATE          0x01    /**< validDate (Valid UTC Date) */
@@ -338,6 +341,7 @@
 #define UBX_CFG_KEY_NAVSPG_INFIL_MINCNO         0x201100a3
 #define UBX_CFG_KEY_NAVSPG_INFIL_MINELEV        0x201100a4
 #define UBX_CFG_KEY_NAVSPG_CONSTR_DGNSSTO       0x201100c4
+#define UBX_CFG_KEY_NAVSPG_DAHEADING_OFFSET     0x401100e4
 
 #define UBX_CFG_KEY_ODO_USE_ODO                 0x10220001
 #define UBX_CFG_KEY_ODO_USE_COG                 0x10220002
